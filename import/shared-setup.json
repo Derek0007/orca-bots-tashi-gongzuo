@@ -1,0 +1,8 @@
+{
+  "template": "Work scheduling and manager communication",
+  "firstSteps": "Describe the task pressure or manager ask in plain language (who asked, what they said, what is already on your plate). The bot asks missing facts once up front, then creates a Run and dispatches workers (produce / AI-reasonableness / workplace-EQ / Claude review; or fast: Kimi + Claude). It returns full reply drafts, real buffered schedules, and weekly-report wording you can send yourself — it never messages others for you.",
+  "connectors": [],
+  "toolsToSignIn": [],
+  "schedulesOff": [],
+  "eventsSuggested": []
+}
